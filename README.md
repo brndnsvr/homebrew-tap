@@ -26,16 +26,6 @@ brew install sysm
 
 [More info](https://github.com/brndnsvr/sysm)
 
-### wzrd-vault
-
-Local-first secrets manager that never leaks secrets to process arguments. Apple Silicon and Intel. MIT licensed.
-
-```bash
-brew install wzrd-vault
-```
-
-[More info](https://github.com/brndnsvr/wzrd-vault)
-
 ## Available Casks
 
 ### MailWzrd
