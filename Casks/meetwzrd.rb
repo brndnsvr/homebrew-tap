@@ -5,7 +5,7 @@ cask "meetwzrd" do
   url "https://github.com/brndnsvr/VoxWzrd-releases/releases/download/v#{version}/MeetWzrd-v#{version}.dmg"
   name "MeetWzrd"
   desc "Meeting assistant — record, transcribe, and summarize with on-device AI"
-  homepage "https://github.com/brndnsvr/MeetWzrd"
+  homepage "https://github.com/brndnsvr/VoxWzrd-releases"
 
   depends_on macos: :sonoma
 

@@ -36,6 +36,14 @@ Privacy-first AI email triage for Apple Mail with native MailKit and Ollama supp
 brew install --cask mailwzrd
 ```
 
+### MeetWzrd
+
+Meeting assistant — record, transcribe, and summarize with on-device AI. Formerly VoxWzrd. Closed source; signed binaries are published via [VoxWzrd-releases](https://github.com/brndnsvr/VoxWzrd-releases).
+
+```bash
+brew install --cask meetwzrd
+```
+
 ### SysMapWzrd
 
 Draw system and network diagrams with vector stencils and save them as self-contained documents. Requires macOS 26 (Tahoe) or later.
@@ -72,14 +80,6 @@ Project-based terminal emulator with split panes and persistent sessions. Requir
 
 ```bash
 brew install --cask wzrdterm
-```
-
-### VoxWzrd
-
-Meeting assistant — record, transcribe, and summarize with on-device AI. Closed source; binaries are published via [VoxWzrd-releases](https://github.com/brndnsvr/VoxWzrd-releases).
-
-```bash
-brew install --cask voxwzrd
 ```
 
 ## Updating
