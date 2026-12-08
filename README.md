@@ -44,6 +44,14 @@ Meeting assistant — record, transcribe, and summarize with on-device AI. Forme
 brew install --cask meetwzrd
 ```
 
+### Snowboard
+
+Native Kanban board for ServiceNow Visual Task Boards. Requires macOS 26 (Tahoe) or later. Closed source; signed binaries are published via [Snowboard-releases](https://github.com/brndnsvr/Snowboard-releases).
+
+```bash
+brew install --cask snowboard
+```
+
 ### SysMapWzrd
 
 Draw system and network diagrams with vector stencils and save them as self-contained documents. Requires macOS 26 (Tahoe) or later.
